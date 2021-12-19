@@ -1,1 +1,25 @@
 ==Medals==
+
+===List of Medals===
+{| class="wikitable" 
+|-
+! Icon
+! Name
+! Description
+|-
+| 
+| Jaig Eyes
+| Highest award achieveable through in-game performance, awarded for extraordinary acts of bravery and daring under<br> unusual and stressful circumstances.
+|-
+| 
+| Medal of Honor
+| Highest award given to an individual for showing great dedication in any field.
+|-
+| 
+| POW Award
+| Awarded to an individual who has spent any amount of time in the custody of the enemy during conflict.
+|-
+| 
+| POW Award
+| Awarded to an individual who was considered missing during combat and not found by the closing of an operation.
+|}
