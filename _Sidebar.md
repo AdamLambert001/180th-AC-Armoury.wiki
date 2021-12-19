@@ -1,2 +1,2 @@
-[[Main Page]]
+[[Home]]<br>
 [[Medals]]
