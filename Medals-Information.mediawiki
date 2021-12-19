@@ -114,5 +114,5 @@
 |}
 ====Campaign Medals====
 ===Recipients===
-Troopers
+Troopers<br>
 [[0001-"Grapeman"]]
