@@ -1,6 +1,7 @@
 ==Medals==
 
 ===List of Medals===
+====Service Medals====
 {| class="wikitable" 
 |- style="background-color:#5b3f69; color:#ffffff;"
 ! Icon
@@ -111,3 +112,4 @@
 | Tom's Award of Flight Competency
 | Classified
 |}
+====Campaign Medals====
