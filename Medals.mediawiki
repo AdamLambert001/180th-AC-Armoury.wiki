@@ -16,10 +16,58 @@
 | Highest award given to an individual for showing great dedication in any field.
 |-
 | 
+| Medal of Valor
+| Award given to an indvidual for displaying valiant performance, extraordinary bravery, and the absence of indecision<br> in incredibly stressful circumstance.
+|-
+| 
+| Medal of Bravery
+| Award given to an individual who has shown great bravery in intense combat.
+|-
+| 
+| Cross of Heroes
+| Award given to individuals performing great acts of selfless heroism in service of their fellow soldier.
+|-
+| 
+| Cross of Clarity
+| Awarded to individuals showing clarity of mind in times of extreme stress.
+|-
+| 
 | POW Award
 | Awarded to an individual who has spent any amount of time in the custody of the enemy during conflict.
 |-
 | 
-| POW Award
+| MIA Medal
 | Awarded to an individual who was considered missing during combat and not found by the closing of an operation.
+|-
+| 
+| Paul's Award of Impromptu Leadership
+| Awarded to individuals who have shown the ability to lead in circumstances where no designated leader is present.
+|-
+| 
+| Award of Medical Prowess
+| Awarded to individuals showing great medical ability in combat and having performed great medical feats.
+|-
+| 
+| Meritorious Service Medal
+| Award given for outstanding meritorious achievement or service
+|-
+| 
+| Gold Crescent
+| Award to NCO's showing good performance in leading their men during stressful situations.
+|-
+| 
+| Silver Crescent
+| Award to troopers showing good performance in combat, recommended by squad leader.
+|-
+| 
+| Bronze Crescent
+| Award to individuals showing good and professional performance in their first weeks of service.
+|-
+| 
+| Veteran of War
+| Award Given to Individuals who have seen extensive combat and have proven their worth far beyond their duties.<br> Have seen combat within two full Campaigns and have been Active for at least six months.
+|-
+| 
+| Golden Talon Award
+| Award given for extraordinary heroism not justifying the Medal of Honor while engaged in an action against an enemy of the Republic
 |}
