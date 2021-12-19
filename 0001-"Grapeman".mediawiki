@@ -13,11 +13,11 @@ Numbers: 0001
 ! Title
 ! Received
 |-
-| [https://media.discordapp.net/attachments/922114307737657384/922208080090005524/MedalOfHonor.png]
+| [[https://media.discordapp.net/attachments/922114307737657384/922208080090005524/MedalOfHonor.png]]
 | Medal of Hobor
 | x4
 |-
-| [https://media.discordapp.net/attachments/922114307737657384/922119984812003379/Veteran_of_War.png]
+| [[https://media.discordapp.net/attachments/922114307737657384/922119984812003379/Veteran_of_War.png]]
 | Veteran of War
 | x1
 |}
