@@ -2,7 +2,7 @@
 
 ===List of Medals===
 {| class="wikitable" 
-|-
+|- style="background-color:#5b3f69; color:#ffffff;"
 ! Icon
 ! Name
 ! Description
