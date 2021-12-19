@@ -70,4 +70,44 @@
 | 
 | Golden Talon Award
 | Award given for extraordinary heroism not justifying the Medal of Honor while engaged in an action against an enemy of the Republic
+|-
+| 
+| Griffin Flight Award
+| Award given to any individual who holds a seat in Griffin leadership.
+|-
+| 
+| Aerial Achievement Medal
+| Award given for sustained meritorious achievement while participating in aerial flight.
+|-
+| 
+| Air Medal
+| Award for meritorious achievement while participating in aerial flight.
+|-
+| 
+| Air Medal
+| Award for meritorious achievement while participating in aerial flight.
+|-
+| 
+| Award of Air Superiority
+| Award given to pilots who have proven their ability to maintain aerial control over the AO.
+|-
+| 
+| Air Combat Action Medal
+| Award given for showing outstanding participation in ground or air combat.
+|-
+| 
+| Combat Readiness Medal
+| Award given for sustained individual combat mission readiness or undertaking the preparedness for direct<br> weapon-system employment.
+|-
+| 
+| Survivability Ribbon
+| Award given for surviving more than fifteen crashes.
+|-
+| 
+| Aerial Target Ribbon
+| Award given for being shot down more than fifteen times.
+|-
+| 
+| Tom's Award of Flight Competency
+| Classified
 |}
