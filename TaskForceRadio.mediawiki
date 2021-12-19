@@ -1,0 +1,55 @@
+==Task Force Radio Guide==
+
+This guide goes over everything that is shown and need-to-know for you to utilise your radio to the best of your abilities.
+
+==Set up and Gear==
+
+===TFR Plugin===
+The required TS plugin is required to play and actually use Task Force Radio. You can find the latest plugin version by 2 different ways:<br>
+: 1. Through the 180th [https://discord.com/channels/622662031522136074/622663533317980179/887094733757890570 Discord]. We normally have the plugin hosted there for those that cannot find theirs in the folder.<br>
+'''OR'''
+: 2. Through your own TaskForceRadio folder.<br>
+: Go to <code>C:\Program Files (x86)\Steam\steamapps\common\Arma 3\!Workshop\@task_force_radio\teamspeak</code><br>
+: in there you will find the plugin. If you cannot see <code>!Workshop</code> you will have to turn on view hidden files in your file explorer.<br>
+
+Double click the plugin and run it. If TeamSpeak is open make sure to restart.
+
+===Gear===
+To get started. For short range radios the 180th uses JLTS CWP-8 ''(The horizontal one)''<br>
+[[https://i.gyazo.com/210473f212613aa2020d6e1bc1065b74.png]]<br>
+
+The CWP-8 has a range of around 5000 meters so can easily transmit to your local squad(s).<br>
+
+Long Range Radios are labelled in the backpack section as "RTO...".
+# CT RTO Backpack - used by Squad Leaders.
+# Mini RTO - used by command members or detachments.
+
+==Keys==
+
+These are the most common Keys. These keys are the default bindings set by TFR, you can change them if you go <code>ESC > Configure > Controls > Configure Addons</code><br>
+then select TFAR in the dropdown.
+{| class="wikitable" 
+|- style="background-color:#5b3f69; color:#ffffff;"
+! Key
+! Description
+|-
+| colspan="2" style="text-align:center;"| Short Range
+|-
+| CTRL + P
+| To bring up the SR radio config
+|-
+| Caps Lock
+| To talk over SR radio
+|-
+| T
+| To talk over your SR Additional channel
+|}
+==Interface & Radio Set Up==
+
+===GUI===
+====Short Range====
+====Long range====
+
+===Radio Channels===
+
+====Additional Channels====
